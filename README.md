@@ -1,0 +1,6 @@
+Native system audio on macOS 13+: record system audio through ScreenCaptureKit without installing BlackHole; macOS 11–12 keeps the BlackHole path
+Studio Trim: remove multiple sections from the timeline, preview skips them automatically, and export/re-export joins the remaining parts into one file; annotations, PiP, Focus and camera swaps are preserved across cuts
+Scheduled Auto Start/Stop for screen recording (macOS 13+): start or stop automatically based on screen, sound or input activity; use Auto Start only, Auto Stop only, or both; auto recordings finish without navigating away; Schedule Record remembers the last selection
+Window Recording and capture modes: record a specific app window even when covered or moved; switch between Screen Area and App Window with a built-in help popover; App Window uses the editable pipeline
+Custom click animations: use Custom GIF/PNG click effects with 0.5–2.0× scale, shared between recording settings and Studio
+Fixes and improvements: resolved black Studio previews on some recordings, kept the recording control bar above the annotation layer, fixed microphone sync in the merged recorder, and refined overlays, window layering and Schedule window layout
